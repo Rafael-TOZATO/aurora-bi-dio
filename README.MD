@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Aurora BI Banner" width="100%" style="border-radius: 8px;" />
+  <img src="1795839751080.gif" alt="Aurora BI — MVP de Inteligência Financeira" title="Aurora BI — MVP de Inteligência Financeira" width="100%" style="border-radius: 8px;" />
 </p>
 
 # 🚀 Aurora BI — Financial Intelligence MVP (Desafio DIO)
