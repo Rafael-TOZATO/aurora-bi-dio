@@ -2,7 +2,7 @@
   <img src="1795839751080.gif" alt="Aurora BI — MVP de Inteligência Financeira" title="Aurora BI — MVP de Inteligência Financeira" width="100%" style="border-radius: 8px;" />
 </p>
 
-# 🚀 Aurora BI — Financial Intelligence MVP (Desafio DIO)
+# 🚀 Aurora BI — Financial Intelligence MVP
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Conclu%C3%ADdo-success?style=for-the-badge" alt="Status Concluído">
